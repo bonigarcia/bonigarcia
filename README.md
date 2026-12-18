@@ -2,9 +2,9 @@
 
 I am an open source and test automation enthusiast, member of the [Selenium](https://github.com/SeleniumHQ/) Technical Leadership Committee and lead developer of [Selenium Manager](https://www.selenium.dev/documentation/selenium_manager/), and the creator and maintainer of [WebDriverManager](https://bonigarcia.dev/webdrivermanager/). See more info about me on my [web page](https://bonigarcia.dev/).
 
-My book *Context Engineering: Build consistent, accurate, predictable AI systems* is currently in MEAP. Check it out in [Manning](https://hubs.la/Q04ksQ8J0).
+My new book *Context Engineering: Build consistent, accurate, predictable AI systems* is now available! Check it out in [Manning](https://hubs.la/Q04ksQ8J0).
 
-<a href="https://hubs.la/Q04ksQ8J0"><img src="https://bonigarcia.dev/context-engineering/img/context-engineering-MEAP-cover.png" width="220" alt="Context Engineering (MEAP) cover"></a>
+<a href="https://hubs.la/Q04ksQ8J0"><img src="https://bonigarcia.dev/context-engineering/img/context-engineering-cover.png" width="220" alt="Context Engineering"></a>
 
 ---
 
