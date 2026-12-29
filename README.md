@@ -10,7 +10,8 @@ My new book *Context Engineering: Build consistent, accurate, predictable AI sys
 
 ### GitHub stats
 
-[![Java rank on GitRanks](https://gitranks.com/badge/user/bonigarcia/language-rank.svg?theme=light)](https://gitranks.com/profile/bonigarcia/languages)
+[![Java rank on GitRanks](https://gitranks.com/badge/user/bonigarcia/language-rank.svg?extra=top&theme=light)](https://gitranks.com/profile/bonigarcia/languages)
+[![GitRanks tier](https://gitranks.com/badge/user/bonigarcia/tier.svg?theme=light)](https://gitranks.com/profile/bonigarcia)
 
 [![GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=bonigarcia&show_icons=true)](https://github.com/bonigarcia?tab=repositories&type=source&sort=stargazers)
 [![Top languages](https://github-readme-stats-extended.vercel.app/api/top-langs?username=bonigarcia&layout=compact&hide=html,css)](https://github.com/bonigarcia?tab=repositories&type=source&language=java&sort=stargazers)
