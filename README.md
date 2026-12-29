@@ -11,9 +11,9 @@ My new book *Context Engineering: Build consistent, accurate, predictable AI sys
 ### GitHub stats
 
 ![GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=bonigarcia&show_icons=true)
-[![GitRanks profile](https://gitranks.com/badge/user/bonigarcia/profile-card.svg?theme=light)](https://gitranks.com/profile/bonigarcia)
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bonigarcia&name=Boni+Garc%C3%ADa)
 ![Top languages](https://github-readme-stats-extended.vercel.app/api/top-langs?username=bonigarcia&layout=compact&hide=html,css)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bonigarcia&name=Boni+Garc%C3%ADa)
+[![GitRanks profile](https://gitranks.com/badge/user/bonigarcia/profile-card.svg?theme=light)](https://gitranks.com/profile/bonigarcia)
 
 ---
 
