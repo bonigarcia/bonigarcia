@@ -1,6 +1,3 @@
-[![License badge](https://img.shields.io/badge/license-Apache2-green.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-[![X](https://img.shields.io/badge/follow-@boni__gg-black?logo=x)](https://x.com/boni_gg)
-
 ### Boni García
 
 I am an open source and test automation enthusiast, member of the [Selenium](https://github.com/SeleniumHQ/) Technical Leadership Committee and lead developer of [Selenium Manager](https://www.selenium.dev/documentation/selenium_manager/), and the creator and maintainer of [WebDriverManager](https://bonigarcia.dev/webdrivermanager/). See more info about me on my [web page](https://bonigarcia.dev/).
